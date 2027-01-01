@@ -1,0 +1,21 @@
+Coffee Sales Dashboard
+Project Overview
+An interactive Excel dashboard designed to analyse coffee sales, profit, and quantity across different cities, countries, and coffee categories.
+Key Metrics
+- Total Sales: 24,216.405
+- Total Profit: 683.36415
+- Total Quantity: 1,886
+Dashboard Features
+- Sales by City and Country
+- Monthly Sales Trend
+- Profit by Coffee Type
+- Quantity by Roast Type
+- Sales by Coffee Type
+- Interactive slicers for filtering data
+Tools & Technologies
+- Microsoft Excel
+- PivotTables & PivotCharts
+- Slicers
+- Data Analysis & Visualization
+Skills Demonstrated
+Data Cleaning, Data Analysis, Dashboard Creation, and Business Insights.
